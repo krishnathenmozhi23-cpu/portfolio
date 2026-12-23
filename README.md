@@ -1,10 +1,6 @@
-# 🚀 Shamya lohitha's Portfolio
+#  Krishna's Portfolio
 
-A modern, responsive, and animated developer portfolio built to showcase my skills, projects, experience, and achievements as a **Full Stack Developer**.
-
-## 🌐 Live Demo
-
-🔗 [https://your-portfolio.vercel.app](https://lohitha-damisetti-portfolio.vercel.app/)
+A modern, responsive, and animated developer portfolio built to showcase my skills, projects, experience, and achievements as a **Full Stack Developer**
 
 ---
 
@@ -126,3 +122,4 @@ If you like this portfolio, consider giving this repository a ⭐.
 ## 📄 License
 
 This project is licensed under the MIT License.
+
